@@ -1,4 +1,6 @@
 ### Contact
 
-Please contact me here
+#### For more information
+
+[Contact me here](Contact)
 
